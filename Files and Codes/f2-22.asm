@@ -1,0 +1,10 @@
+;RCR , RCL  
+
+CLC   ; CF=0  
+MOV AL,11111111B 
+RCR AL,1    ; AL=01111111 ,CF=1
+     
+     
+CLC
+MOV BL,11111111B 
+RCL BL,1    ; BL=11111110  ,CF=1
